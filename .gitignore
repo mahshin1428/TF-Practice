@@ -19,6 +19,9 @@ override.tf.json
 *.key
 *.pub
 *.crt
+terra_key
+terra_key.*
+
 
 # Terraform lock file (optional — can be kept if you want to track provider versions)
 .terraform.lock.hcl
