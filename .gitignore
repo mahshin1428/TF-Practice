@@ -19,8 +19,10 @@ override.tf.json
 *.key
 *.pub
 *.crt
+
+# Terraform SSH keys
 terra_key
-terra_key.*
+terra_key.pub
 
 
 # Terraform lock file (optional — can be kept if you want to track provider versions)
