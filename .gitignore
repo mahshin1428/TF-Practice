@@ -1,0 +1,37 @@
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Exclude backup and override files
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Exclude sensitive key files
+*.pem
+*.key
+*.pub
+*.crt
+
+# Terraform lock file (optional — can be kept if you want to track provider versions)
+.terraform.lock.hcl
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Ignore system files
+Thumbs.db
+
+# Ignore Terraform plan output files
+plan.out
